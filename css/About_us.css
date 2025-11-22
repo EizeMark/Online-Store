@@ -1,0 +1,45 @@
+.block1 {
+    justify-content: center;
+    align-items: flex-start;
+}
+
+
+
+.block1 .Settings {
+    text-align: center;
+    font-size: 1.250em;
+    color: #4b4b4e;
+    font-weight: 600;
+    margin-bottom: 30px;
+    margin-top: 30px;
+    padding-bottom: 50px;
+}
+
+.block1 .Settings p {
+
+    text-align: left;
+    font-size: 1.250em;
+    font-weight: 900;
+    margin-bottom: 40px;
+}
+
+.block1 .Settings h1 {
+    font-size: 1.0em;
+    text-align: left;
+    font-weight: 400;
+    margin-top: 30px;
+}
+
+.block1 .Settings h2 {
+    text-align: left;
+    font-size: 0.700em;
+    font-weight: 200;
+    width: 439px;
+    margin-top: 10px;
+}
+
+.block1 .Settings .img {
+    padding: 140px 0px;
+    width: 400px;
+    height: auto;
+}

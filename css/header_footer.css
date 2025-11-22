@@ -1,0 +1,313 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: opensans;
+    font-weight: normal;
+    font-style: normal;
+    src: url("../fonts/OpenSans-Regular.ttf")
+}
+
+@font-face {
+    font-family: opensans;
+    font-weight: 300;
+    src: url("../fonts/OpenSans-Light.ttf")
+}
+
+@font-face {
+    font-family: opensans;
+    font-weight: 600;
+    src: url("../fonts/OpenSans-SemiBold.ttf")
+}
+
+@font-face {
+    font-family: opensans;
+    font-weight: 900;
+    src: url("../fonts/OpenSans-ExtraBold.ttf")
+}
+
+.container-fluid {
+    width: 100%;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.container img {
+    width: 150px;
+    height: auto;
+}
+
+.d-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+body {
+    font-family: "opensans", Arial, Helvetica, sans-serif;
+    width: 100%;
+    font-size: 16px;
+}
+
+header > .container {
+    padding: 40px 10px;
+}
+
+header .burgerIcon {
+    width: 40px;
+    display: none;
+    margin: 0!important;
+}
+
+header .container .menu a {
+    font-size: 0.875em;
+    text-decoration: none;
+    color: #4b4b4e;
+    margin: 0 15px;
+}
+
+header .container .menu a:hover,
+header .container .menu a.active {
+    color: #addfad;
+    font-weight: 600;
+    padding-bottom: 3px;
+    border-bottom: 3px solid #9bcf9b;
+}
+
+header form div {
+    justify-content: center;
+    padding: 10px 20px;
+    border: 1px solid #9bcf9b;
+    border-radius: 50px;
+    width: 320px;
+}
+
+header form div input[type="text"]{
+    border: none;
+    margin-right: 10px ;
+    width: 300px;
+}
+
+header form div input[type="submit"] {
+    background: url("../images/search_header_icon.png") no-repeat;
+    background-size: cover;
+    width: 17px;
+    height: 13px;
+    border: none;
+}
+
+header form div input[type="submit"]:hover {
+    cursor: pointer;
+}
+
+    header .cart {
+    align-items: flex-start;
+    margin-right: 7px;
+}
+
+header .cart img {
+    width: 29px;
+    height: 26px;
+    margin-right: 7px;
+}
+
+
+header .cart div p {
+    font-size:  0.938em;
+    color: #838383;
+}
+
+header .cart div a {
+    font-size:  0.750em;
+    color: #9bcf9b;
+}
+
+footer {
+    background-color: #4b4b4e;
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+.hours__row {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    margin-bottom: 10px;
+}
+
+.opening-hours__days {
+    color: #fff;
+    background: #212121;
+    width: 60px;
+    text-align: center;
+    padding: 3px 5px 4px;
+    margin-right: 10px;
+}
+
+.opening-hours__time {
+    font-size: 0.875em;
+    color: #fff;
+}
+
+.opening-hours__row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    display: -ms-flexbox;
+    margin-bottom: 7px;
+    justify-content: flex-start;
+}
+
+.opening-hours__phone{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    text-decoration: none;
+    font-size: 0.875em;
+    color: #fff;
+    padding: 0px 53px;
+}
+
+
+.opening-hours__phone:hover {
+    color: #addfad;
+}
+
+.opening-hours__phone2 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    text-decoration: none;
+    font-size: 0.875em;
+    color: #fff;
+    padding: 3px 45px 4px;
+}
+
+.opening-hours__phone2:hover {
+    color: #addfad;
+}
+
+.Telephone_Receiver {
+    width: 20px!important;
+    height: 20px!important;
+}
+
+footer .container {
+    align-items: flex-start;
+}
+
+footer .left {
+    align-items: flex-start;
+}
+
+footer .left nav {
+    margin-left: 50px;
+    align-items: flex-start;
+}
+
+footer .left nav a {
+    display: block;
+    font-size: 0.875em;
+    color: #ffffff;
+    margin-bottom: 20px;
+    text-decoration: none;
+}
+
+footer .left nav a:hover, footer .left nav a.active {
+    color: #addfad;
+}
+
+footer .right form div {
+    justify-content: left;
+    width: 458px;
+    border-bottom: 1px solid #ffffff;
+}
+
+footer .right form input[type="text"] {
+    pad: 8px 0;
+    width: 100%;
+    background: none;
+    border: none;
+}
+
+footer .right form input[type="submit"] {
+    width: 28px;
+    height: 19px;
+    background: url("../images/search_header_icon_white.png") no-repeat;
+    background-size: cover;
+    border: none;
+}
+
+footer .right > div {
+    text-align: center;
+    font-size: 0.875em;
+    color: #ffffff;
+    margin-top: 33px;
+    margin-bottom: 15px;
+}
+
+footer .right .box {
+    width: 35px;
+    height: 35px;
+    display: inline-block;
+    margin: 16px 16px 0;
+}
+
+footer .right .insta {
+    background: url() no-repeat;
+    background-size: cover;
+}
+
+footer .right .insta {
+    background: url(../images/instagram_white.png) no-repeat;
+    background-size: cover;
+}
+
+footer .right .insta:hover {
+    background: url(../images/instagram_green.png) no-repeat;
+    background-size: cover;
+    cursor: pointer;
+}
+
+footer .right .telegram {
+    background: url(../images/telegram_white.png) no-repeat;
+    background-size: cover;
+}
+
+footer .right .telegram:hover {
+    background: url(../images/telegram_green.png) no-repeat;
+    background-size: cover;
+    cursor: pointer;
+}
+
+footer .right .tiktok {
+    background: url(../images/tiktok_white.png) no-repeat;
+    background-size: cover;
+}
+
+footer .right .tiktok:hover {
+    background: url(../images/tiktok_green.png) no-repeat;
+    background-size: cover;
+    cursor: pointer;
+}
+
+footer .copyrights {
+    text-align: center;
+    color: #f3f3f3;
+    font-size: 0.750em;
+    margin-top: 60px;
+}

@@ -1,0 +1,220 @@
+/*
+>= 1200
+992 - 1199
+768 - 991
+576 - 768
+460 - 576
+414 - 460
+375 - 414
+320 - 375
+*/
+
+@media screen and (max-width: 1199px) {
+
+    header form div {
+        width: 200px;
+    }
+    header form div input[type="text"] {
+        border: none;
+        margin-right: -19px;
+        width: 140px;
+    }
+
+    header form div input[type="submit"] {
+        width: 15px;
+        border: none;
+    }
+
+    footer .right form div {
+        width: 330px;
+    }
+
+    .opening-hours__days {
+        padding: 3px 5px 4px;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    header > .container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    header > .container > img {
+        margin-right: 0;
+    }
+
+    header > .container form {
+        margin-right: 7px;
+        margin-bottom: 7px;
+    }
+
+    header > .container form, header > .container .cart {
+        margin-top: 20px;
+    }
+
+    header form div {
+        width: 365px;
+    }
+
+    header form div input[type="text"] {
+        border: none;
+    margin-right: 10px ;
+    width: 300px;
+    }
+
+    footer .right form div {
+        width: 350px;
+  
+    }
+
+    footer .right .box {
+        width: 25px;
+        height: 25px;
+        display: inline-block;
+        margin: 15px 16px 0;
+    }
+
+    footer .container {
+        flex-wrap: wrap;
+    }
+
+    footer .right {
+        margin: 20px auto 0;
+    }
+
+    footer .copyrights {
+        margin-top: 15px;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+    
+    header .menu {
+        margin: 15px 0px;
+    }
+
+    footer .opening-hours__phone {
+        padding: 3px 23px 4px;
+    }
+
+    footer .opening-hours__phone2 {
+        padding: 3px 15px 4px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+
+    header form div {
+        width: 250px;
+    }
+
+    header form div input[type="text"] {
+        border: none;
+    margin-right: 0px ;
+    width: 190px;
+    }
+
+    header > .container > img {
+        margin-right: 150px;
+    }
+
+    header .container .menu {
+        display: none;
+    }
+
+    header .container .menu a {
+        margin: 0px 10px;
+        display: block;
+        margin-top: 17px;
+        margin-bottom: 17px;
+    }
+
+    header .burgerIcon {
+        display: inline-block;
+    }
+
+    header .container .menu a:hover, header .container .menu a.active {
+        border: none;
+        margin-top: 17px;
+        margin-bottom: 17px;
+       
+    }
+
+    .opening-hours__days {
+        padding: 3px 0px 4px;
+        margin-right: 2px;
+    }
+
+    footer .left nav a {
+        margin-left: -50px;
+    }
+
+    footer .opening-hours__phone {
+        padding: 3px 4px 4px;
+    }
+
+    footer .opening-hours__phone2 {
+        padding: 3px 0px 4px;
+    }
+}
+
+@media screen and (max-width: 460px) {
+
+    header > .container form, header > .container .cart {
+        margin-top: 15px;
+    }
+
+    header > .container > img {
+        margin-right: 110px;
+    }
+
+    footer .left {
+        display: block;
+    }
+
+    footer .left figure {
+        text-align: center;
+    }
+
+    .opening-hours__days {
+        margin-left: 80px;
+    }
+
+    footer .left nav a {
+        text-align: center;
+    }
+
+    footer .left nav a {
+        margin-bottom: 15px;
+        margin-left: -48px;
+    }
+
+    .opening-hours__time {
+
+        margin-left: 0px;
+    }
+
+    footer .opening-hours__phone {
+        padding: 3px 8px 3px;
+    }
+
+    footer .opening-hours__phone2 {
+        padding: 3px 1px 3px;
+    }
+}
+
+@media screen and (max-width: 375px) {
+
+    header form {
+      margin-right: 0!important;  
+    }
+    
+    footer .right form div {
+        width: 226px;
+    }
+
+    .opening-hours__days {
+        margin-left: 26px;
+    }
+}

@@ -1,0 +1,265 @@
+.block1 {
+    justify-content: left;
+    align-items: flex-start;
+}
+
+.block1 .menu {
+    
+}
+
+.block1 .menu a {
+    display: block;
+    text-decoration: none;
+    color: #7b7b7d;
+    font-size: 1.125em;
+    margin-top: 13px;
+    padding: 12px 44px;
+    white-space: nowrap;
+}
+
+.block1 .menu a:hover,
+.block1 .menu a.active {
+    color: white;
+    font-weight: bold;
+    background-color: #addfad;
+    border-radius: 20px;
+    width: 341px;
+}
+
+.block1 .items {
+    padding-left: 30px;
+}
+.block1 .items .sort {
+    margin-bottom: 25px;
+}
+
+.block1 .items .sort p {
+    color: #444444;
+    font-size: 1em;
+    margin-top: 45px;
+    margin-left: 25px;
+}
+
+.block1 .items .sort p a {
+    display: flex;
+    display: inline-block;
+    text-decoration: none;
+    color: #000000;
+    margin-left: 10px;
+    width: 65px;
+    background: url("../images/main/Arrow.png") no-repeat;
+    background-size: 20px 20px;
+    background-position: 100% 50%;
+}
+
+.block1 .items .sort p a:hover,
+.block1 .items .sort p a.active {
+    background: url("../images/main/GreenArrow.png") no-repeat;
+    background-size: 20px 20px;
+    color: #addfad;
+    background-position: 100% 50%;
+    font-weight: 600;
+}
+
+.block1 .items .boxes {
+    flex-wrap: wrap;
+} 
+
+.block1 .items .boxes .box{
+    margin-bottom: 28px;
+    margin-left: 4px;
+} 
+
+.block1 .items .boxes .box1{
+    margin-bottom: 28px;
+}
+
+.intel {
+    margin-left: 20px;
+    margin-top: 33px;
+}
+.block1 figure figcaption {
+    padding-left: 61px;
+    color: #4b4b4e;
+}
+
+.box1 figure figcaption p,
+.box figure figcaption p {
+    font-size: 0.938em;
+}
+
+.box figure figcaption p span {
+    font-size: 1.250em;
+    font-weight: 600;
+    margin-left: 4px;
+}
+
+.box1 figure figcaption p span {
+    font-size: 1.250em;
+    font-weight: 600;
+    margin-left: 65px;
+}
+
+.box1 .title,
+.box .title {
+    color: #4b4b4e;
+    font-size: 0.775em;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.box1 button,
+.box button {
+    width: 90%;
+    padding: 12px;
+    border-radius: 20px;
+    background-color: #addfad;
+    color: #fff;
+    margin-left: 15px;
+    margin-top: 15px;
+    border: none;
+}
+
+
+.box1 button:hover,
+.box button:hover {
+    cursor: pointer;
+}
+
+.boxes1 {
+    margin-left: 264px;
+    margin-right: 99px;
+}
+
+.ContainerSize {
+    padding-right: 1px;
+}
+
+.rightarrow {
+    transform: scaleX(-1);
+    width: 12px!important;
+    
+}
+
+.arrowsetting {
+    width: 12px!important;
+
+}
+
+.rightarrow1 {
+    transform: scaleX(-1);
+    width: 12px!important;
+}
+
+.arrowsetting1 {
+    width: 12px!important;
+
+}
+
+.block1 .items .pagination{
+    text-align: center;
+}
+
+.block1 .items .pagination a {
+    margin: 0 5px;
+    color: #686868;
+    text-decoration: none;
+}
+
+.block1 .items .pagination a:hover,
+.block1 .items .pagination a.active {
+    color: #addfad;
+    font-weight: 900;
+}
+
+.news h2, .adv h2, .sub h2{
+    margin-top: 71px;
+    margin-bottom: 14px;
+    color: #4b4b4e;
+    font-size: 1.875em;
+    font-weight: 600px;
+    margin-left: 574px;
+}
+
+.adv div p {
+    color: #838388;
+    font-size: 1.125em;
+    font-weight: 300;
+    max-width: 345px;
+}
+
+.adv div p span {
+    font-weight: bold;
+}
+
+.adv div figure {
+    margin: 0px 50px;
+    text-align: center;
+    width: 100px;
+}
+
+.adv div figure figcaption {
+    color: #a9a9ad;
+    font-size: 0.875em;
+    font-weight: 300;
+}
+
+.sub {
+    color: #4b4b4e;
+    margin-left: 377px;
+}
+
+.sub h1{
+    margin-bottom: 10px;
+}
+
+.sub .title {
+    text-align: center;
+    margin-left: -179px;
+    font-size: 1.250em;
+    color: #4b4b4e;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.Button-Email {
+    margin-left: 46px;
+}
+
+.sub form div input {
+    border-radius: 20px;
+    font-size: 0.938em;
+}
+
+.sub form div input[type="email"] {
+    padding: 15px;
+    border: 1px solid #9a9a9a;
+    width: 260px;
+
+}
+
+.sub form div input[type="submit"] {
+    border: none;
+    padding: 15px;
+    border: 1px solid #9a9a9a;
+    width: 260px;
+    text-align: center;
+    background-color: #4b4b4e;
+    color: #fff;
+}
+
+.sub form div input[type="submit"]:hover {
+    cursor: pointer;
+}
+
+.sub p:not(.title) {
+    font-size: 13px;
+    color: #8b8b8d;
+    margin-top: 15px;
+    margin-bottom: 60px;
+    margin-left: 78px;
+}
+
+.sub p:not(.title) a {
+    color: #9393f1;
+}
